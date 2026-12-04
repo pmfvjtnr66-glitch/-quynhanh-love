@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For anh chào bé ❤️</title>
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#ffd6e7,#e6d5ff);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #713d62;
+}
+.card {
+  background: white;
+  padding: 35px 22px;
+  margin: 20px;
+  border-radius: 25px;
+  box-shadow: 0 10px 35px #a66b8740;
+  max-width: 340px;
+}
+h1 { color: #e65b91; }
+.heart { font-size: 55px; }
+button {
+  background: #ed78a5;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 17px;
+  margin-top: 15px;
+}
+#message {
+  display: none;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="heart">💗</div>
+  <h1>Hi Quỳnh Anh!</h1>
+  <p>Có một người muốn gửi đến cậu một điều đặc biệt...</p>
+  <button onclick="showMessage()">Mở lời nhắn 💌</button>
+  <div id="message">
+    <h2>Quỳnh Anh ❤️</h2>
+    <p>Cảm ơn cậu đã xuất hiện trong cuộc sống của Bảo.</p>
+    <p>Mong chúng mình sẽ có thật nhiều kỷ niệm đẹp nhé!</p>
+    <h3>From Bảo 💗</h3>
+  </div>
+</div>
+<script>
+function showMessage() {
+  document.getElementById("message").style.display = "block";
+}
+</script>
+</body>
+</html>
